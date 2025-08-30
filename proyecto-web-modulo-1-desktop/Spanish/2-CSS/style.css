@@ -1,0 +1,171 @@
+/* ======= RESET GENERAL ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ======= HEADER ======= */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #1b0a04;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 50px;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav .active {
+  text-decoration: underline;
+}
+
+/* ======= BOTÓN DE IDIOMA ======= */
+.language-selector {
+  position: relative;
+}
+
+.lang-btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 0.3rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.lang-btn img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.lang-dropdown {
+  display: none;
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.lang-dropdown div {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.lang-dropdown div:hover {
+  background-color: #eee;
+}
+
+/* ======= HERO ======= */
+.hero {
+  background: url('/Spanish/0.1-Imagenes/portada.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  color: #fff;
+  position: relative;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #fefefd;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #fefefd;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.btn-orange {
+  background-color: #ef892d;
+  padding: 0.8rem 2rem;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: background-color 0.3s;
+}
+
+.btn-orange:hover {
+  background-color: #e77a15;
+}
+
+/* ======= WHATSAPP ======= */
+/* WhatsApp Button */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 15;
+}
+
+.whatsapp img {
+  width: 50px;
+  height: 50px;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+  }
+
+  header {
+    justify-content: space-between;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
